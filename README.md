@@ -1,0 +1,2 @@
+# MachematicalModeling
+工科问题求解过程中的数学基础和方法
